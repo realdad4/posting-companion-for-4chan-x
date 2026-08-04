@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <g fill="none" stroke="#d7dbe0" stroke-width="8" stroke-linejoin="round">
+    <path d="M48 12h32l4 13 11 5 12-7 22 22-7 12 5 11 13 4v32l-13 4-5 11 7 12-22 22-12-7-11 5-4 13H48l-4-13-11-5-12 7-22-22 7-12-5-11-13-4V64l13-4 5-11-7-12 22-22 12 7 11-5z"/>
+    <circle cx="64" cy="64" r="34"/>
+  </g>
+  <text x="64" y="70" text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700"
+        fill="#7fbf3f">P</text>
+</svg>
